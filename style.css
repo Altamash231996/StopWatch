@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+
+    color: rgb(245, 215, 48);
+    background-image: linear-gradient(rgba(0,0,0,0.1)),url(backggg.jpg);
+    background-size: 130vw;
+     background-position: center;
+     background-repeat: no-repeat;
+    height: 100%;
+
+
+}
+
+
+.stopwatch{
+
+    width: 90%;
+    max-width: 600px;
+
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("backggg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    padding: 40px 0;
+    margin: 200px auto 0;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.8);
+}
+
+.stopwatch h1{
+    margin-top: 6px;
+    padding: 40px;
+    font-size:60px;
+    font-weight: 600;
+    color: lightblue;
+    
+}
+.button{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.button img{
+    width: 50px;
+    background: linear-gradient(gold,white);
+}
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 50px;
+}
+.title h1{
+    color:lightblue;
+    background: white;
+    font-size: 100px;
+}
